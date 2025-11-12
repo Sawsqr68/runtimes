@@ -235,7 +235,7 @@ sp-weights = { version = "31.0.0", default-features = false }
 static_assertions = { version = "1.1.0" }
 substrate-wasm-builder = { version = "23.0.0" }
 system-parachains-constants = { path = "system-parachains/constants", default-features = false }
-tokio = { version = "1.36.0" }
+tokio = { version = "1.38.2" }
 xcm = { version = "14.0.1", default-features = false, package = "staging-xcm" }
 xcm-builder = { version = "15.0.0", default-features = false, package = "staging-xcm-builder" }
 xcm-emulator = { version = "0.13.0" }
@@ -243,7 +243,7 @@ xcm-executor = { version = "15.0.0", default-features = false, package = "stagin
 xcm-runtime-apis = { version = "0.2.0", default-features = false }
 anyhow = { version = "1.0.82" }
 subxt = { version = "0.35.0", default-features = false }
-tracing-subscriber = { version = "0.3.18" }
+tracing-subscriber = { version = "0.3.20" }
 zombienet-sdk = { version = "0.2.4" }
 tuplex = { version = "0.1.0", default-features = false }
 relay-common = { path = "relay/common", default-features = false }
